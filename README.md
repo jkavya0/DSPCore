@@ -40,7 +40,7 @@ the filter types.
   sinc-shaped magnitude and the linear phase.
 - **FFT:** the spectrum of a test signal with NumPy's FFT, with the frequency axis in Hz.
 - **STFT:** my own STFT with a Hann window and hop size, shown as a spectrogram of a signal
-  whose frequency changes halfway through.
+  where a second tone at 15 Hz starts halfway through.
 - **Frequency analysis:** spectral leakage when a tone doesn't fall exactly on a DFT bin
   (5.5 Hz), how a Hann window reduces it, what zero-padding does and doesn't change, and a
   tone in noise.
